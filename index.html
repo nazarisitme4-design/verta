@@ -9,6 +9,7 @@
     content="Verta Peyzaj; Mersin'de peyzaj tasarımı, uygulama, otomatik sulama, bahçe bakımı ve villa bahçesi çözümleri sunar.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
   <link
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;500;600;700;800&display=swap"
     rel="stylesheet">
@@ -86,7 +87,59 @@
         </div>
       </div>
     </section>
+<section id="projeler" class="section projects-slider-section">
+  <div class="projects-head">
+    <p class="eyebrow">Projelerimiz</p>
+    <h2>Uyguladığımız yaşam alanları.</h2>
+    <p>Verta Peyzaj olarak tasarladığımız ve uyguladığımız seçili peyzaj çalışmalarından örnekler.</p>
+  </div>
 
+  <div class="swiper vertaProjects">
+    <div class="swiper-wrapper">
+
+      <div class="swiper-slide">
+        <div class="project-slide-card">
+          <img src="assets/img/slider1.png" alt="Villa Bahçesi">
+          <div class="project-slide-content">
+            <span>Villa Bahçesi</span>
+            <h3>Modern Bahçe Tasarımı</h3>
+            <p>Taş yol, bitkilendirme ve gece aydınlatma uygulaması.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="project-slide-card">
+          <img src="assets/img/slider2.png" alt="Site Peyzajı">
+          <div class="project-slide-content">
+            <span>Site Peyzajı</span>
+            <h3>Ortak Alan Düzenleme</h3>
+            <p>Yeşil alan, otomatik sulama ve bakım planlaması.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="project-slide-card">
+          <img src="assets/img/slider3.png" alt="Bahçe Aydınlatma">
+          <div class="project-slide-content">
+            <span>Aydınlatma</span>
+            <h3>Gece Bahçesi Konsepti</h3>
+            <p>Mekanı öne çıkaran sıcak ışık ve peyzaj vurguları.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="swiper-pagination"></div>
+
+    <div class="project-nav">
+      <button class="project-prev">‹</button>
+      <button class="project-next">›</button>
+    </div>
+  </div>
+</section>
     <section id="surec" class="section process-section">
       <div class="process-head">
         <p class="eyebrow">İş Sürecimiz</p>
@@ -248,6 +301,33 @@
     document.getElementById("cookieAccept").addEventListener("click", () => { localStorage.setItem("cookieChoice", "accepted"); cookieBox.classList.remove("show"); });
     document.getElementById("cookieReject").addEventListener("click", () => { localStorage.setItem("cookieChoice", "rejected"); cookieBox.classList.remove("show"); });
   </script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  new Swiper(".vertaProjects", {
+    loop: true,
+    speed: 900,
+    spaceBetween: 24,
+    grabCursor: true,
+    autoplay: {
+      delay: 3500,
+      disableOnInteraction: false,
+    },
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+    navigation: {
+      nextEl: ".project-next",
+      prevEl: ".project-prev",
+    },
+    breakpoints: {
+      0: { slidesPerView: 1.08 },
+      768: { slidesPerView: 2 },
+      1100: { slidesPerView: 3 }
+    }
+  });
+</script>
 </body>
 
 </html>

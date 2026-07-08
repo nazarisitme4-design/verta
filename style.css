@@ -965,3 +965,133 @@ nav a {
         flex-direction: column
     }
 }
+
+.projects-slider-section {
+    background:
+        radial-gradient(circle at 15% 20%, rgba(200, 168, 112, .08), transparent 28%),
+        linear-gradient(180deg, #0F1F17, #08100c);
+    overflow: hidden;
+}
+
+.projects-head {
+    max-width: 760px;
+    margin-bottom: 55px;
+}
+
+.projects-head p {
+    color: rgba(245, 245, 242, .75);
+    line-height: 1.8;
+}
+
+.vertaProjects {
+    position: relative;
+    padding-bottom: 70px;
+}
+
+.project-slide-card {
+    position: relative;
+    height: 520px;
+    overflow: hidden;
+    border: 1px solid rgba(200, 168, 112, .25);
+    background: #08100c;
+}
+
+.project-slide-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(.72) saturate(1.05);
+    transition: 1s ease;
+}
+
+.project-slide-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(180deg, rgba(15, 31, 23, .05), rgba(15, 31, 23, .85)),
+        radial-gradient(circle at bottom, rgba(37, 72, 50, .75), transparent 55%);
+}
+
+.project-slide-card:hover img {
+    transform: scale(1.08);
+}
+
+.project-slide-content {
+    position: absolute;
+    left: 28px;
+    right: 28px;
+    bottom: 28px;
+    z-index: 2;
+}
+
+.project-slide-content span {
+    color: #C8A870;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 800;
+}
+
+.project-slide-content h3 {
+    color: #F5F5F2;
+    font-size: 30px;
+    margin: 12px 0;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.project-slide-content p {
+    color: rgba(245, 245, 242, .78);
+    line-height: 1.7;
+    margin: 0;
+}
+
+.project-nav {
+    position: absolute;
+    right: 0;
+    top: -105px;
+    display: flex;
+    gap: 10px;
+}
+
+.project-nav button {
+    width: 52px;
+    height: 52px;
+    border: 1px solid rgba(200, 168, 112, .35);
+    background: rgba(245, 245, 242, .03);
+    color: #C8A870;
+    font-size: 36px;
+    line-height: 1;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.project-nav button:hover {
+    background: #C8A870;
+    color: #0F1F17;
+}
+
+.swiper-pagination-bullet {
+    background: rgba(245, 245, 242, .45);
+    opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+    background: #C8A870;
+}
+
+@media(max-width:900px) {
+    .project-slide-card {
+        height: 420px;
+    }
+
+    .project-nav {
+        position: static;
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    .project-slide-content h3 {
+        font-size: 26px;
+    }
+}
